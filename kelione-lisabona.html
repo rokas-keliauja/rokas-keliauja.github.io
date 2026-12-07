@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <title>Menuo Lisabonoje - Rokas keliauja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rokas keliauja</h1>
+    <p>kelioniu dienorastis</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Pradzia</a>
+    <a href="apie.html">Apie mane</a>
+  </nav>
+
+  <main>
+    <div class="irasas">
+      <h2>Menuo Lisabonoje!</h2>
+      <p class="data">2026-12-03</p>
+      <p>Na ka, galiu pagaliau pasakyti. Visa gruodi gyvenu Lisabonoje! Kelione padeda
+        organizuoti <b>SunWay Travel</b>, tai yra apmokama partneryste.</p>
+      <p>Pirma diena praleidau Alfamos rajone, vakare kava mazoje kavineje. Siltai, +16,
+        o Vilniuje dabar sniegas :)</p>
+      <p>Visa informacija agenturoms ir partneriams: <a href="media-kit.pdf">media kit (PDF)</a></p>
+
+      <h3>Nuotraukos</h3>
+      <div class="galerija">
+        <img src="img/lisabona1.jpg" alt="Lisabona" onclick="rodytiDidele(this)">
+        <img src="img/lisabona2.jpg" alt="Lisabona" onclick="rodytiDidele(this)">
+        <img src="img/kavine.jpg" alt="Kava pirma diena" onclick="rodytiDidele(this)">
+      </div>
+      <!-- TODO: dGlrcmFpIGlzdHJpbnRpIGtlbGlvbmVfcGxhbmFzLm1kIGlzIHJlcG8= -->
+    </div>
+  </main>
+
+  <div id="didele" onclick="uzdarytiDidele()">
+    <img id="didele-img" src="" alt="">
+  </div>
+
+  <footer>
+    &copy; <span id="metai"></span> Rokas Vilkaitis | visur mane rasite kaip <b>vilkastravels</b>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
